@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Order - Tessera Tech</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Tessera</span>
+                <span class="logo-tech">Tech</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="demo.html">Demo Zone</a></li>
+                <li><a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Order Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">
+                Complete Your <span class="hero-highlight">Order</span>
+            </h1>
+            <p class="hero-subtitle">
+                Please fill out the form below to place your order. We'll contact you within 24 hours.
+            </p>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order-page">
+        <div class="container order-container">
+            <!-- Order Summary -->
+            <div class="order-summary-box" id="orderSummary">
+                <h3><i class="fas fa-receipt"></i> Order Summary</h3>
+                <div id="orderItemsList">
+                    <!-- Order items will be loaded by JavaScript -->
+                </div>
+                <div class="summary-row total" id="orderTotal">
+                    <span>Total</span>
+                    <span>$0</span>
+                </div>
+                <div class="form-note">
+                    <p><i class="fas fa-info-circle"></i> Review your order above before submitting the form.</p>
+                </div>
+            </div>
+
+            <!-- Order Instructions -->
+            <div class="rule-section">
+                <h3><i class="fas fa-clipboard-check"></i> Before You Order</h3>
+                <ul class="rule-list">
+                    <li>Make sure you have Facebook Page Editor access ready</li>
+                    <li>Check the delivery timeline for your selected products</li>
+                    <li>Review our <a href="rules.html">Rules & Terms</a> before ordering</li>
+                    <li>Have your business details and requirements ready</li>
+                    <li>Ensure you can provide necessary access within 24 hours of order confirmation</li>
+                </ul>
+            </div>
+
+            <!-- Google Form -->
+            <div class="google-form-container">
+                <h3><i class="fab fa-google"></i> Order Form</h3>
+                <p style="color: var(--gray-600); margin-bottom: 1.5rem;">
+                    Please fill out this form completely. All fields are required unless marked optional.
+                </p>
+                
+                <div class="form-options">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSclK8fOXmySEVNCw8zStOGKMlMaEpF2bfDIn3xjzznywL1LCA/viewform" 
+                       class="btn btn-primary" target="_blank">
+                        <i class="fas fa-shopping-cart"></i> Order Form (New Customers)
+                    </a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScWqIEW4rQHZtAKONJ5i8Dt9mn6cgQvfnz7Km9PiuNAAaqvDw/viewform" 
+                       class="btn btn-secondary" target="_blank">
+                        <i class="fas fa-level-up-alt"></i> Upgrade to Pro Form (Existing Customers)
+                    </a>
+                </div>
+
+                <div style="margin-top: 2rem; padding: 1.5rem; background-color: var(--gray-50); border-radius: var(--radius);">
+                    <h4><i class="fas fa-exclamation-circle"></i> Important Notes:</h4>
+                    <ul style="color: var(--gray-700); margin-top: 0.5rem;">
+                        <li>After submitting the form, you'll receive a confirmation email within 24 hours</li>
+                        <li>We'll contact you via email or WhatsApp to discuss requirements</li>
+                        <li>Development starts after 50% advance payment</li>
+                        <li>Delivery timeline begins after receiving all required access</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Support Note -->
+            <div class="form-note" style="margin-top: 2rem;">
+                <p><i class="fas fa-headset"></i> Need help? Contact us before ordering: 
+                    <a href="contact.html" style="color: var(--primary-blue);">Contact Support</a> | 
+                    WhatsApp: 01406980269 | 
+                    Email: tesseratech01@gmail.com
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">Tessera</span>
+                        <span class="logo-tech">Tech</span>
+                    </a>
+                    <p class="footer-tagline">Automation & Scalability for Startups</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Products</h4>
+                        <ul>
+                            <li><a href="products.html">Chatbots</a></li>
+                            <li><a href="products.html">Websites</a></li>
+                            <li><a href="demo.html">Demo Zone</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="rules.html">Rules & Terms</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Quick Actions</h4>
+                        <ul>
+                            <li><a href="order.html">Place Order</a></li>
+                            <li><a href="cart.html">View Cart</a></li>
+                            <li><a href="demo.html">Try Demo</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Tessera Tech. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/share/1872pbnqh7/" class="social-link" target="_blank">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-messenger"></i>
+                    </a>
+                    <a href="mailto:tesseratech01@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+    <script>
+        // Display order summary
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('tesseraCart')) || [];
+            const orderItemsList = document.getElementById('orderItemsList');
+            const orderTotal = document.getElementById('orderTotal');
+            
+            if (cart.length === 0) {
+                orderItemsList.innerHTML = `
+                    <div style="text-align: center; padding: 2rem; color: var(--gray-600);">
+                        <i class="fas fa-shopping-cart" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                        <p>Your cart is empty</p>
+                        <a href="products.html" class="btn btn-primary" style="margin-top: 1rem;">
+                            Browse Products
+                        </a>
+                    </div>
+                `;
+                orderTotal.querySelector('span:last-child').textContent = '$0';
+                return;
+            }
+            
+            let itemsHTML = '';
+            let total = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                
+                itemsHTML += `
+                    <div class="summary-row">
+                        <span>${item.name} × ${item.quantity}</span>
+                        <span>$${itemTotal}</span>
+                    </div>
+                `;
+            });
+            
+            orderItemsList.innerHTML = itemsHTML;
+            orderTotal.querySelector('span:last-child').textContent = `$${total}`;
+        });
+    </script>
+</body>
+</html>

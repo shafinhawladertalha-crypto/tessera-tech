@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Tessera Tech</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Tessera</span>
+                <span class="logo-tech">Tech</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="demo.html">Demo Zone</a></li>
+                <li><a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Products Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">
+                Our <span class="hero-highlight">Product</span> Suite
+            </h1>
+            <p class="hero-subtitle">
+                Choose from our range of chatbots and website solutions designed for startups.
+            </p>
+        </div>
+    </section>
+
+    <!-- Products Container -->
+    <section class="products-page">
+        <div class="container">
+            <div id="productsContainer">
+                <!-- Products will be loaded by JavaScript -->
+            </div>
+            
+            <!-- Package Comparison -->
+            <div class="rule-section">
+                <h3>Package Comparison & Delivery Timeline</h3>
+                <div class="form-note">
+                    <p><strong>Note to Developer:</strong> Client will provide detailed package comparison table</p>
+                </div>
+                <ul class="rule-list">
+                    <li><strong>Basic Packages:</strong> Delivery within 48-72 hours</li>
+                    <li><strong>Pro Packages:</strong> Delivery within 5-7 business days</li>
+                    <li><strong>Custom Solutions:</strong> Timeline based on requirements</li>
+                    <li><strong>Rush Delivery:</strong> Available at 25% additional cost</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="trust" style="padding: 3rem 0;">
+        <div class="container">
+            <h2 class="section-title">Ready to Automate?</h2>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="cart.html" class="btn btn-primary" style="font-size: 1.25rem; padding: 16px 32px;">
+                    <i class="fas fa-shopping-cart"></i> View Your Cart
+                </a>
+                <a href="demo.html" class="btn btn-secondary" style="font-size: 1.25rem; padding: 16px 32px; margin-left: 1rem;">
+                    <i class="fas fa-play-circle"></i> Try Demo First
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">Tessera</span>
+                        <span class="logo-tech">Tech</span>
+                    </a>
+                    <p class="footer-tagline">Automation & Scalability for Startups</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Products</h4>
+                        <ul>
+                            <li><a href="products.html">Chatbots</a></li>
+                            <li><a href="products.html">Websites</a></li>
+                            <li><a href="demo.html">Demo Zone</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="rules.html">Rules & Terms</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Quick Actions</h4>
+                        <ul>
+                            <li><a href="order.html">Place Order</a></li>
+                            <li><a href="cart.html">View Cart</a></li>
+                            <li><a href="demo.html">Try Demo</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Tessera Tech. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/share/1872pbnqh7/" class="social-link" target="_blank">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-messenger"></i>
+                    </a>
+                    <a href="mailto:tesseratech01@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>
